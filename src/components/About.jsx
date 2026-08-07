@@ -11,7 +11,7 @@ function About() {
           <p>From building an AI-powered women safety app published in IEEE Xplore and presented at NIT, to developing a full-stack e-commerce platform during my internship at Gateway Software Solutions — I love turning ideas into real, working software.</p>
           <p>I'm a quick learner who enjoys working across the stack. Whether it's a pixel-perfect UI or a Python backend, I bring the same care and attention to everything I build.</p>
           <div style={{marginTop:"2.5rem"}}>
-            <a href="./Deepa_N_FullStackDeveloper_Resume.pdf" className="btn-primary">View My Resume</a>
+            <a href="/my-portfolio/Deepa_N_FullStackDeveloper_Resume.pdf" target="_blank" rel="noreferrer" className="btn-primary">View My Resume</a>
           </div>
         </div>
       </div>
