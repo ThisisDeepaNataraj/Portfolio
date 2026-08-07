@@ -15,11 +15,11 @@ function Hero() {
         </p>
         <div className="hero-actions">
           <a href="#projects" className="btn-primary">View My Work</a>
-          <a href="/Deepa_N_FullStackDeveloper_Resume.pdf" download className="btn-outline">Download My Resume</a>
+          <a href="./Deepa_N_FullStackDeveloper_Resume.pdf" download className="btn-outline">Download My Resume</a>
         </div>
       </div>
       <div className="hero-right">
-        <img src="/Illustration.png" alt="developer illustration" />
+        <img src="./Illustration.png" alt="developer illustration" />
       </div>
     </section>
   );
