@@ -19,7 +19,7 @@ function Hero() {
         </div>
       </div>
       <div className="hero-right">
-        <img src="./Illustration.png" alt="developer illustration" />
+        <img src="/Portfolio/Illustration.png" alt="developer illustration" />
       </div>
     </section>
   );
