@@ -36,18 +36,6 @@ function Experience() {
               <p>CGPA 8.11 · Specializing in frontend development, AI/ML, and full-stack web applications. Active participant in technical symposiums and inter-college events.</p>
             </div>
           </div>
-          <div style={{marginTop:"3rem"}}>
-            <div className="section-label" style={{marginBottom:"1.5rem"}}>Certifications</div>
-            <div className="timeline-item">
-              <div className="timeline-date">2025</div>
-              <div className="timeline-dot" style={{background:"var(--paper)"}}></div>
-              <div className="timeline-content">
-                <h3>Presented Paper in NIT Nagaland</h3>
-                <div className="timeline-org">IEEE Silicon Conference · NIT</div>
-                <p>Presented the VeilGuard Framework for AI-Powered Offline Women Safety. Paper published in IEEE Xplore. Research covers offline CNN + NLP-based emergency detection for women's safety.</p>
-              </div>
-            </div>
-          </div>
         </div>
 
       </div>
