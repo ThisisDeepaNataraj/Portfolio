@@ -25,7 +25,7 @@ function Hero() {
           </a>
 
           <a
-            href="./Deepa_N_FullStackDeveloper_Resume.pdf"
+            href="/Deepa_N_FullStackDeveloper_Resume.pdf"
             download
             className="btn-outline"
           >
@@ -36,7 +36,7 @@ function Hero() {
 
       <div className="hero-right">
         <img
-          src="/Portfolio/Illustration.png"
+          src="/Illustration.png"
           alt="developer illustration"
         />
       </div>
